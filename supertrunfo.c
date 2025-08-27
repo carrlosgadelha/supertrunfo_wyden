@@ -9,6 +9,8 @@ int main() {
     float carta_01_area;
     float carta_01_PIB;
     int carta_01_pontos_turisticos;
+    float carta_01_densidade;
+    float carta_01_pib_per_capita;
 
     // Definindo as variáveis da segunda carta.
     char carta_02_estado;
@@ -18,6 +20,8 @@ int main() {
     float carta_02_area;
     float carta_02_PIB;
     int carta_02_pontos_turisticos;
+    float carta_02_densidade;
+    float carta_02_pib_per_capita;
 
     // Cadastrando a primeira carta.
     printf("Carta 01: \n");
@@ -43,6 +47,10 @@ int main() {
     printf("Escreva a quantidade de pontos turisticos.\n");
     scanf("%d", &carta_01_pontos_turisticos);
 
+    //Calculando a densidade populacional e o pib per capita da primeira carta!
+    carta_01_densidade = carta_01_habitantes / carta_01_area;
+    carta_01_pib_per_capita = carta_01_PIB / carta_01_habitantes;
+
     // Cadastrando a segunda carta!
     printf("Carta 02: \n");
 
@@ -67,6 +75,10 @@ int main() {
     printf("Escreva a quantidade de pontos turisticos.\n");
     scanf("%d", &carta_02_pontos_turisticos);
 
+    //Calculando a densidade populacional e o pib per capita da primeira carta!
+    carta_02_densidade = carta_02_habitantes / carta_02_area;
+    carta_02_pib_per_capita = carta_02_PIB / carta_02_habitantes;
+
     // Mostrando os dados das cartas cadastradas!
 
     printf("----------------------------------------------\n");
@@ -75,17 +87,21 @@ int main() {
     printf("Codigo: %s\n", carta_01_codigo);
     printf("Nome: %s\n", carta_01_nome);
     printf("Habitantes: %d\n", carta_01_habitantes);
-    printf("Area: %2f\n", carta_01_area);
-    printf("PIB: %2f\n", carta_01_PIB);
+    printf("Area: %2f km²\n", carta_01_area);
+    printf("PIB: %2f bilhoes de reais\n", carta_01_PIB);
     printf("Pontos Turisticos: %d\n", carta_01_pontos_turisticos);
+    printf("Densidade populacional: %2f hab/km²\n", carta_01_densidade);
+    printf("PIB per capita: %2f reais\n", carta_01_pib_per_capita);
     printf("----------------------------------------------\n");
     printf("Carta 02\n");
     printf("Estado: %c\n", carta_02_estado);
     printf("Codigo: %s\n", carta_02_codigo);
     printf("Nome: %s\n", carta_02_nome);
     printf("Habitantes: %d\n", carta_02_habitantes);
-    printf("Area: %2f\n", carta_02_area);
-    printf("PIB: %2f\n", carta_02_PIB);
+    printf("Area: %2f km²\n", carta_02_area);
+    printf("PIB: %2f bilhoes de reais\n", carta_02_PIB);
     printf("Pontos Turisticos: %d\n", carta_02_pontos_turisticos);
+    printf("Densidade populacional: %2f hab/km²\n", carta_02_densidade);
+    printf("PIB per capita: %2f reais\n", carta_02_pib_per_capita);
     return 0;
 }
