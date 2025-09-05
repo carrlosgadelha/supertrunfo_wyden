@@ -4,7 +4,7 @@ int main() {
     // Definindo as variáveis da primeira carta.
     char carta_01_estado;
     char carta_01_codigo[5];
-    char carta_01_nome[20];
+    char carta_01_nome[50];
     int carta_01_habitantes;
     float carta_01_area;
     float carta_01_PIB;
@@ -15,7 +15,7 @@ int main() {
     // Definindo as variáveis da segunda carta.
     char carta_02_estado;
     char carta_02_codigo[5];
-    char carta_02_nome[20];
+    char carta_02_nome[50];
     int carta_02_habitantes;
     float carta_02_area;
     float carta_02_PIB;
@@ -103,5 +103,41 @@ int main() {
     printf("Pontos Turisticos: %d\n", carta_02_pontos_turisticos);
     printf("Densidade populacional: %2f hab/km²\n", carta_02_densidade);
     printf("PIB per capita: %2f reais\n", carta_02_pib_per_capita);
+
+    printf("----------------------------------------------\n");
+    //Comparaçao entre as duas cartas!
+    int carta_ganhadora_habitantes;
+    float carta_ganhadora_area;
+    float carta_ganhadora_PIB;
+    int carta_ganhadora_pontos_turisticos;
+    float carta_ganhadora_densidade;
+    float carta_ganhadora_pib_per_capita;
+
+    if(carta_01_habitantes > carta_02_habitantes){
+        printf("Ganhadora em Habitantes: %s\n", &carta_01_nome);
+    } else {
+        printf("Ganhadora em Habitantes: %s\n", &carta_02_nome);
+    }
+    if(carta_01_area > carta_02_area){
+        printf("Ganhadora em Area: %s\n", carta_01_nome);
+    } else {
+        printf("Ganhadora em Area: %s\n", carta_02_nome);
+    }
+    if(carta_01_PIB > carta_02_PIB){
+        printf("Ganhadora em PIB: %s\n", carta_01_nome);
+    } else {
+        printf("Ganhadora em PIB: %s\n", carta_02_nome);
+    }
+    if(carta_01_densidade > carta_02_densidade){
+        printf("Ganhadora em Densidade: %s\n", carta_01_nome);
+    } else {
+        printf("Ganhadora em Densidade: %s\n", carta_02_nome);
+    }
+    if(carta_01_pib_per_capita > carta_02_pib_per_capita){
+        printf("Ganhadora em PIB per Capita: %s\n", carta_01_nome);
+    } else {
+        printf("Ganhadora em PIB per Capita: %s\n", carta_02_nome);
+    }
+
     return 0;
 }
